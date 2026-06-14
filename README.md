@@ -1,0 +1,1 @@
+This Repository contain small python project created while learning python
