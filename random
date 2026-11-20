@@ -1,0 +1,27 @@
+
+import random
+
+# Generate a random number between 1 and 100
+secret_number = random.randint(1, 100)
+
+attempts = 0
+
+print("===== NUMBER GUESSING GAME =====")
+print("I have generated a number between 1 and 100.")
+
+while True:
+
+    guess = int(input("Enter your guess: "))
+    attempts += 1
+
+    if guess > secret_number:
+        print("Too High! Try Again.")
+
+    elif guess < secret_number:
+        print("Too Low! Try Again.")
+
+    else:
+        print("Congratulations! You Won!")
+        print("The correct number was:", secret_number)
+        print("Total attempts:", attempts)
+        break
